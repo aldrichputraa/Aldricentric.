@@ -2,7 +2,7 @@
 
 Platform manajemen aspirasi mahasiswa dan dashboard analitik cerdas berbasis web yang dirancang untuk mempermudah pelaporan, pelacakan tiket secara transparan, serta pengambilan keputusan berbasis data di lingkungan kampus.
 
-🔗 **Live Demo:** 🔗 **Live Demo:** https://aldricentric.vercel.app/
+ 🔗 **Live Demo:** https://aldricentric.vercel.app/
 
 
 ---
